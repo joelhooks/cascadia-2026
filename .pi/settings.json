@@ -1,0 +1,6 @@
+{
+  "packages": [
+    "git:github.com/joelhooks/pi-notes",
+    "/Users/joel/Code/joelhooks/pi-gateway"
+  ]
+}
